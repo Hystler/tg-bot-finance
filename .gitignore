@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+expenses.db
+expenses.db-shm
+expenses.db-wal
